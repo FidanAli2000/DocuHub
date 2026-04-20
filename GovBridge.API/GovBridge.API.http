@@ -1,0 +1,6 @@
+@GovBridge.API_HostAddress = http://localhost:5062
+
+GET {{GovBridge.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

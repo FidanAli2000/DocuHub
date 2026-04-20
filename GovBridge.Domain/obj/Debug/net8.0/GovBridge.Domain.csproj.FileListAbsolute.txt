@@ -1,0 +1,15 @@
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\bin\Debug\net8.0\GovBridge.Domain.deps.json
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\bin\Debug\net8.0\GovBridge.Domain.dll
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\bin\Debug\net8.0\GovBridge.Domain.pdb
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\bin\Debug\net8.0\GovBridge.Common.dll
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\bin\Debug\net8.0\GovBridge.Common.pdb
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.csproj.AssemblyReference.cache
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.AssemblyInfoInputs.cache
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.AssemblyInfo.cs
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.csproj.CoreCompileInputs.cache
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridg.D57C295F.Up2Date
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.dll
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\refint\GovBridge.Domain.dll
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\GovBridge.Domain.pdb
+C:\Users\auce2\source\repos\GovBridge\GovBridge.Domain\obj\Debug\net8.0\ref\GovBridge.Domain.dll

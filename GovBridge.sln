@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GovBridge.Common", "GovBridge.Common\GovBridge.Common.csproj", "{AA5D870A-5BC3-409C-AAAA-726815700923}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GovBridge.Domain", "GovBridge.Domain\GovBridge.Domain.csproj", "{51189113-20BD-484B-87E8-64CC39722E87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GovBridge.Repository", "GovBridge.Repository\GovBridge.Repository.csproj", "{8F971675-3782-4645-B154-71920D5058C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GovBridge.DAL.SqlServer", "GovBridge.DAL.SqlServer\GovBridge.DAL.SqlServer.csproj", "{C6775745-75D1-47DD-AC7A-44A559B2BF08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GovBridge.Application", "GovBridge.Application\GovBridge.Application.csproj", "{6CC17322-34B2-4731-8DF1-865FF6C4C5BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GovBridge.API", "GovBridge.API\GovBridge.API.csproj", "{C64BBBD1-4A38-400B-9A65-DB1B43428CE5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA5D870A-5BC3-409C-AAAA-726815700923}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA5D870A-5BC3-409C-AAAA-726815700923}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA5D870A-5BC3-409C-AAAA-726815700923}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA5D870A-5BC3-409C-AAAA-726815700923}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51189113-20BD-484B-87E8-64CC39722E87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51189113-20BD-484B-87E8-64CC39722E87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51189113-20BD-484B-87E8-64CC39722E87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51189113-20BD-484B-87E8-64CC39722E87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F971675-3782-4645-B154-71920D5058C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F971675-3782-4645-B154-71920D5058C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F971675-3782-4645-B154-71920D5058C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F971675-3782-4645-B154-71920D5058C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6775745-75D1-47DD-AC7A-44A559B2BF08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6775745-75D1-47DD-AC7A-44A559B2BF08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6775745-75D1-47DD-AC7A-44A559B2BF08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6775745-75D1-47DD-AC7A-44A559B2BF08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CC17322-34B2-4731-8DF1-865FF6C4C5BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CC17322-34B2-4731-8DF1-865FF6C4C5BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CC17322-34B2-4731-8DF1-865FF6C4C5BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CC17322-34B2-4731-8DF1-865FF6C4C5BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C64BBBD1-4A38-400B-9A65-DB1B43428CE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C64BBBD1-4A38-400B-9A65-DB1B43428CE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C64BBBD1-4A38-400B-9A65-DB1B43428CE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C64BBBD1-4A38-400B-9A65-DB1B43428CE5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A6416EE5-9196-42CE-870E-7171F624C4CB}
+	EndGlobalSection
+EndGlobal

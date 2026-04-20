@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZXs8WsugNjg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\auce2\\source\\repos\\GovBridge\\GovBridge.Repository\\GovBridge.Repository.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.14\\microsoft.extensions.configuration.abstractions.9.0.14.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.14\\microsoft.extensions.primitives.9.0.14.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.11.0\\microsoft.identitymodel.abstractions.8.11.0.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.11.0\\microsoft.identitymodel.jsonwebtokens.8.11.0.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.identitymodel.logging\\8.11.0\\microsoft.identitymodel.logging.8.11.0.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.11.0\\microsoft.identitymodel.tokens.8.11.0.nupkg.sha512",
+    "C:\\Users\\auce2\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.11.0\\system.identitymodel.tokens.jwt.8.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
